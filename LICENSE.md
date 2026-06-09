@@ -1,4 +1,4 @@
-#  
+#  scary shawarma kiosk Scripts vip is the best scary shawarma kiosk Script, featuring auto-sell and invisibility. Safe and powerful for all your needs.
 
 
 
